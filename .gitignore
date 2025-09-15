@@ -6,3 +6,6 @@
 /main.tfplan
 /terraform.tfstate
 /terraform.tfstate.backup
+*.jar
+/.azure-tf-server-priv
+/azure-tf-server-priv
